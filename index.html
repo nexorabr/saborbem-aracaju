@@ -1,0 +1,128 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Sabor Bem | Almoço, doces e café em Aracaju</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#14161a;--papel:#f6f3ec;--verde:#5f8f2e;--verdeclaro:#cfe3a6;--baga:#9b1c36;--rosa:#f3d3d9;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 'Public Sans',sans-serif;color:var(--ink);background:var(--papel);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3,.big{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.zz{height:22px;background:conic-gradient(from -45deg at 50% 100%,var(--ink) 0 90deg,transparent 0) 0 0/44px 22px,var(--papel)}
+.zz.i{background:conic-gradient(from -45deg at 50% 100%,var(--papel) 0 90deg,transparent 0) 0 0/44px 22px,var(--ink)}
+.zz.v{background:conic-gradient(from -45deg at 50% 100%,var(--papel) 0 90deg,transparent 0) 0 0/44px 22px,var(--verde)}
+.zz.b{background:conic-gradient(from -45deg at 50% 100%,var(--papel) 0 90deg,transparent 0) 0 0/44px 22px,var(--baga)}
+.w{padding:64px var(--m)}.in{max-width:1120px;margin:auto}
+.tag{font:700 13px/1 'Public Sans';letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px;display:block}
+h2{font-size:clamp(46px,12vw,92px);margin-bottom:24px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--baga);color:#fff;font:700 16px 'Public Sans';text-decoration:none;border-radius:4px}
+.bt.v{background:var(--verdeclaro);color:var(--ink)}.bt.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+/* topo */
+.top{background:var(--ink);color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px var(--m)}
+.logo{font:900 30px 'Big Shoulders Display';text-transform:uppercase;letter-spacing:.02em;text-decoration:none}.logo b{color:var(--verdeclaro)}
+nav a.bt{min-height:44px;padding:0 18px;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.hero .pic img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero .tx{padding:36px var(--m) 52px}
+.hero h1{font-size:clamp(58px,17vw,128px);margin-bottom:20px}.hero h1 em{font-style:normal;color:var(--verdeclaro)}
+.hero p{max-width:30em;color:#d9d9d4;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:640px}.hero .pic{order:2;position:relative}.hero .pic img{position:absolute;inset:0;height:100%;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px 56px}}
+/* faixa */
+.fx{background:var(--verde);color:#fff;padding:30px var(--m)}.fx .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px}
+.fx .big{font-size:54px;display:block}.fx span.s{font-size:15px;opacity:.95}
+/* vitrine */
+.vit{background:var(--papel)}.vit .lead{max-width:34em;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}}
+.it .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.it .tx{padding-top:18px;display:grid;gap:8px;justify-items:start}.it .n{font:900 22px 'Big Shoulders Display';color:var(--baga)}
+.it h3{font-size:44px}.it p{max-width:28em}.it .bt{margin-top:8px}
+/* frase */
+.fr{background:var(--baga);color:#fff;padding:84px var(--m)}.fr p{font:900 clamp(44px,11vw,96px)/1 'Big Shoulders Display';text-transform:uppercase;max-width:15em;margin:auto}
+/* loja */
+.lj{background:var(--ink);color:#fff}.lj .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.lj h2{color:var(--verdeclaro)}.lj p{color:#d9d9d4;margin-bottom:16px;max-width:32em}
+.lj img{width:100%;aspect-ratio:4/3;object-fit:cover}.lj .two{display:grid;gap:16px}
+@media(min-width:900px){.lj .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}}
+/* galeria */
+.ga h2{margin-bottom:28px}.gg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}.g0{grid-column:1/-1}.g0 img{aspect-ratio:16/10}.g3{grid-column:1/-1}.g3 img{aspect-ratio:16/10}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}.g0,.g3{grid-column:span 2}}
+/* depoimentos */
+.dp{background:var(--rosa)}.dp h2{color:var(--baga)}.dps{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:900px){.dps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+blockquote{background:#fff;padding:28px 24px;border-radius:4px;display:grid;gap:16px;align-content:start}
+blockquote .st{color:var(--baga);letter-spacing:.2em;font-size:18px}blockquote p{white-space:pre-line}blockquote cite{font:600 15px 'Public Sans';font-style:normal;color:#4a4d52}
+/* pedido */
+.pd{background:var(--verde);color:#fff}.pd h2{color:#fff}
+form{background:var(--papel);color:var(--ink);padding:28px 22px;border-radius:4px;display:grid;gap:18px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px}legend{font:900 32px 'Big Shoulders Display';text-transform:uppercase;margin-bottom:10px}
+fieldset label{padding:12px 16px;border:2px solid var(--ink);border-radius:4px;display:flex;align-items:center;font-weight:600;background:#fff}
+label:has(input[type=checkbox]:checked){background:var(--ink);color:#fff}label:has(:focus-visible){outline:3px solid var(--baga);outline-offset:2px}
+input[type=text]{padding:0 14px;border:2px solid var(--ink);border-radius:4px;font-family:inherit;background:#fff}
+[data-msg]{background:#fff;border-left:5px solid var(--verde);padding:14px 16px;font-size:15px}
+form .bt{width:100%}
+/* duvidas */
+.dv{background:var(--papel)}details{border-top:2px solid var(--ink);padding:6px 0}details:last-of-type{border-bottom:2px solid var(--ink)}
+summary{font:800 28px/1.1 'Big Shoulders Display';text-transform:uppercase;padding:14px 0}details p{padding:0 0 16px;max-width:36em}
+/* horario */
+.hr{background:var(--ink);color:#fff}.hr h2{color:var(--verdeclaro)}.hr .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.hr dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}.hr dt{font-weight:700}.hr dd{color:#d9d9d4}
+@media(min-width:900px){.hr .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--ink);color:#9a9c9f;padding:0 var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform 300ms cubic-bezier(.23,1,.32,1)}
+.fixo.on{transform:none}.fixo .bt{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:40px}}
+</style></head><body>
+<header class="top"><nav><a class="logo" href="#">Sabor<b>Bem</b></a><a class="bt" data-btn data-botao-topo href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<div class="hero"><div class="pic"><img src="img/hero.jpg" alt="Prato do dia com salada ao lado" width="1200" height="1000"></div>
+<div class="tx"><span class="tag" data-abre="0" style="color:var(--verdeclaro)">Aracaju · Inácio Barbosa</span><h1 data-abre="1">Almoço leve, <em>doce</em> e café.</h1>
+<p data-abre="2">Prato do dia, salada, brownie e café na Av. Tancredo Neves. Peça pelo WhatsApp e a gente confirma o resto na conversa.</p>
+<div class="btns" data-cta-topo data-abre="3"><a class="bt" data-btn href="#pedido">Monte seu pedido</a><a class="bt o" data-btn href="#vitrine">Ver o que tem</a></div></div></div></header>
+<div class="zz i"></div>
+<section class="fx"><div class="in"><div><span class="big">4,6 ★</span><span class="s">nota no Google</span></div><div><span class="big">239</span><span class="s">avaliações de quem foi</span></div><div><span class="big">Ter–Sáb</span><span class="s">terça a sexta 12h às 18h, sábado 8h às 17h</span></div></div></section>
+<section class="w vit" id="vitrine"><div class="in"><span class="tag" style="color:var(--baga)">Na mesa</span><h2>O que sai da cozinha</h2><p class="lead">Quatro pedidos para começar. Toque no botão do prato e a mensagem já vai pronta para o WhatsApp.</p><div class="grid"><article class="it" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato do dia" loading="lazy" width="1200" height="1200"></div>
+<div class="tx"><span class="n">01</span><h3>Prato do dia</h3><p>O almoço muda a cada dia. Pergunte qual é o de hoje.</p><a class="bt" data-btn href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20o%20prato%20do%20dia.%20Qual%20%C3%A9%20o%20de%20hoje%20e%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/salada.jpg" alt="Salada da casa" loading="lazy" width="1200" height="1200"></div>
+<div class="tx"><span class="n">02</span><h3>Salada da casa</h3><p>Folhas, cenoura, repolho roxo e sementes, com o molho à parte.</p><a class="bt" data-btn href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20a%20salada%20da%20casa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/quente.jpg" alt="Prato quente" loading="lazy" width="1200" height="1200"></div>
+<div class="tx"><span class="n">03</span><h3>Prato quente</h3><p>Para o almoço de terça a sexta, e de sábado também.</p><a class="bt" data-btn href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20um%20prato%20quente.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/brownie.jpg" alt="Brownie e café" loading="lazy" width="1200" height="1200"></div>
+<div class="tx"><span class="n">04</span><h3>Brownie e café</h3><p>Para fechar o almoço ou para a tarde de café.</p><a class="bt" data-btn href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20um%20brownie%20com%20caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="fr"><p data-palavras>Hora do almoço, pausa da tarde ou sábado de café: tem lugar na mesa.</p></section>
+<div class="zz i" style="transform:scaleY(-1);background-color:var(--baga)"></div>
+<section class="w lj"><div class="in cols"><div><span class="tag" style="color:var(--verdeclaro)">A casa</span><h2>Entre, sente, fique</h2><p>Salão interno refrigerado, para uma refeição com calma, e área externa com mesas para quem prefere o ar livre.</p><p>Fica na Av. Presidente Tancredo Neves, 336, no Inácio Barbosa, em Aracaju. Pelo WhatsApp você confirma o que tem no dia antes de sair de casa.</p><a class="bt v" data-btn href="https://maps.google.com/?cid=7858122058075053059" target="_blank" rel="noopener">Ver no mapa</a></div>
+<div class="two" data-entra="foto"><div class="pic"><img src="img/patio.jpg" alt="Área externa" loading="lazy"></div><div class="pic"><img src="img/salao.jpg" alt="Salão interno" loading="lazy"></div></div></div></section>
+<section class="w ga"><div class="in"><span class="tag" style="color:var(--verde)">Dá uma olhada</span><h2>Mesa posta</h2><div class="gg"><div class="g g0"><img src="img/patio.jpg" alt="Área externa com mesas coloridas" loading="lazy"></div><div class="g g1"><img src="img/g-folhas.jpg" alt="Salada" loading="lazy"></div><div class="g g2"><img src="img/g-garrafa.jpg" alt="Mesa com salada" loading="lazy"></div><div class="g g3"><img src="img/salao.jpg" alt="Salão interno" loading="lazy"></div><div class="g g4"><img src="img/g-cafe.jpg" alt="Café" loading="lazy"></div><div class="g g5"><img src="img/g-frango.jpg" alt="Prato do dia" loading="lazy"></div><div class="g g6"><img src="img/g-mesa.jpg" alt="Prato quente na mesa" loading="lazy"></div><div class="g g7"><img src="img/g-porta.jpg" alt="Entrada" loading="lazy"></div></div></div></section>
+<section class="w dp"><div class="in"><span class="tag" style="color:var(--baga)">Quem deu 5 estrelas</span><h2>Quem foi, voltou a falar</h2><div class="dps">
+<blockquote data-entra="sobe"><span class="st">★★★★★</span><p>Ambiente delicioso! Afeto em toda parte! A comida é um prazer a parte!</p><cite>Clara M. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><span class="st">★★★★★</span><p>Restaurante agradável, comida leve, saudável e gostosa. O atendimento foi ótimo.</p><cite>Sofia H. · no Google</cite></blockquote>
+<blockquote data-entra="sobe"><span class="st">★★★★★</span><p>Um otimo local para intolerantes, com um ótimo custo x benefício. É muito bom ir em um restaurante e não ter que se preocupar com a contaminação cruzada de leite: é bem mais comum que imaginamos.
+
+A comida é um capìtulo a parte. Tem almoço, doces, cafes bem saborosos.
+
+Há um ambiente interno, que é refrigerado e charmoso, porém cabem poucas pessoas. Também, conta com a área externa,  bem arrumada.
+
+Atendimento muito rapido, simpatico e atencioso.
+
+Há onde para o veículo na calçada na frente.
+
+Recomendo.</p><cite>Marcelo A. · no Google</cite></blockquote></div></div></section>
+<section class="w pd" id="pedido"><div class="in"><span class="tag">Pedido</span><h2>Monte o seu</h2>
+<form data-pedido="5579998020777" data-oi="Oi, Sabor Bem! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="o prato do dia">Prato do dia</label><label><input type="checkbox" value="uma salada">Salada da casa</label><label><input type="checkbox" value="um prato quente">Prato quente</label><label><input type="checkbox" value="um brownie">Brownie</label><label><input type="checkbox" value="um café">Café</label></fieldset>
+<label for="det" style="font-weight:600">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Sabor Bem! Vim pelo site e quero fazer um pedido.</p>
+<a class="bt" data-btn data-envia href="https://wa.me/5579998020777" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="w dv"><div class="in"><span class="tag" style="color:var(--baga)">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no "Monte o seu" ou toque em Pedir no prato. A mensagem vai pronta para o WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, no WhatsApp.</p></details>
+<details><summary>Qual é o prato do dia?</summary><p>O almoço muda a cada dia. Pergunte no WhatsApp qual é o de hoje.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sexta, das 12h às 18h. Sábado, das 8h às 17h. Segunda e domingo fechado.</p></details>
+<details><summary>Fica onde?</summary><p>Av. Presidente Tancredo Neves, 336, Inácio Barbosa, Aracaju, SE.</p></details>
+<details><summary>Entregam?</summary><p>Pergunte no WhatsApp.</p></details></div></section>
+<section class="w hr"><div class="in cols"><div><span class="tag" style="color:var(--verdeclaro)">Venha</span><h2>Horário e endereço</h2><p style="max-width:28em;margin-bottom:22px">Av. Presidente Tancredo Neves, 336<br>Inácio Barbosa · Aracaju, SE · 49040-490</p><div class="btns"><a class="bt v" data-btn href="https://maps.google.com/?cid=7858122058075053059" target="_blank" rel="noopener">Abrir no mapa</a><a class="bt o" data-btn href="https://www.instagram.com/sabordobemfuncional" target="_blank" rel="noopener">Instagram</a></div></div>
+<dl><dt>Segunda</dt><dd>Fechado</dd><dt>Terça a sexta</dt><dd>12h às 18h</dd><dt>Sábado</dt><dd>8h às 17h</dd><dt>Domingo</dt><dd>Fechado</dd></dl></div></section>
+<footer><div class="zz i" style="margin:0 calc(-1*var(--m))"></div><p style="padding-top:28px">Sabor Bem · Aracaju, SE</p></footer>
+<div class="fixo" id="fx"><a class="bt" data-btn href="https://wa.me/5579998020777?text=Oi%2C%20Sabor%20Bem%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
